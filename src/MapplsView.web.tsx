@@ -28,9 +28,12 @@ import {
   mapViewStateInternal,
   markerIconExtentPx,
 } from '@mapconductor/js-sdk-core';
-import { MapplsProvider, MapplsConfig } from './MapplsProvider';
-import type { MapplsViewStateInterface } from './MapplsViewState';
-import type { MapplsViewController } from './MapplsViewController';
+import {
+  MapplsProvider,
+  type MapplsConfig,
+  type MapplsViewController,
+  type MapplsViewStateInterface,
+} from '@mapconductor/js-for-mappls';
 
 export interface MapplsMapViewProps extends MapViewBaseProps<MapplsViewStateInterface> {
   // Web-specific
