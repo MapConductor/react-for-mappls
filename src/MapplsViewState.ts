@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useObservedMapViewState } from '@mapconductor/js-sdk-react/internal';
 import {
   MapplsViewState,
   type MapplsViewStateInterface,
@@ -12,5 +13,6 @@ export type { MapplsViewStateInterface, MapplsViewStateParams };
 
 export function useMapplsViewState(params: MapplsViewStateParams = {}): MapplsViewStateInterface {
   const [state] = useState(() => new MapplsViewState(params));
+  useObservedMapViewState(state);
   return state;
 }
