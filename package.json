@@ -1,6 +1,6 @@
 {
   "name": "@mapconductor/react-for-mappls",
-  "version": "0.4.1",
+  "version": "0.6.1",
   "description": "Mappls (MapmyIndia) provider for MapConductor React SDK",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -19,8 +19,7 @@
   "scripts": {
     "build": "tsup src/index.ts --format cjs,esm --dts",
     "dev": "tsup src/index.ts --format cjs,esm --watch",
-    "clean": "rm -rf dist",
-    "test": "node --test \"test/**/*.test.mjs\""
+    "clean": "rm -rf dist"
   },
   "keywords": [
     "maps",
@@ -33,12 +32,13 @@
   "author": "MapConductor",
   "license": "Apache-2.0",
   "peerDependencies": {
-    "@mapconductor/js-sdk-core": "^0.4.1",
+    "@mapconductor/js-sdk-core": "^0.5.0",
     "react": "^18.0.0 || ^19.0.0"
   },
   "dependencies": {
-    "@mapconductor/js-sdk-core": "^0.4.1",
-    "@mapconductor/js-sdk-react": "^0.4.1",
+    "@mapconductor/js-for-mappls": "^0.6.0",
+    "@mapconductor/js-sdk-core": "^0.5.0",
+    "@mapconductor/js-sdk-react": "^0.6.1",
     "mappls-web-maps": "^3.8.1"
   },
   "devDependencies": {
